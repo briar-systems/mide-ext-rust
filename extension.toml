@@ -1,6 +1,6 @@
 id      = "rust"
 name    = "Rust"
-version = "0.1.0"
+version = "0.2.0"
 about   = "Rust: coloring, the language server, build, run, test, debug and format"
 mide    = "0.3.0"
 api     = 1
